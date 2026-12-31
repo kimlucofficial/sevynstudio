@@ -1,0 +1,18 @@
+{
+  "name": "sevyn-bot",
+  "version": "1.0.0",
+  "description": "SEVYN STUDIO Discord bot",
+  "author": "Luke",
+  "private": true,
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "discord.js": "^14.29.0"
+  }
+}
